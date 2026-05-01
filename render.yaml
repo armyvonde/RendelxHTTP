@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: xhttp-relay
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: TARGET_DOMAIN
+        sync: false   # مقدار رو خودت در داشبورد Render وارد کن
+    autoDeploy: true
